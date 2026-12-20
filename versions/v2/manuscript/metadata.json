@@ -1,0 +1,23 @@
+{
+  "id": "seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai",
+  "revision": 2,
+  "problem_ids": [
+    "seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai"
+  ],
+  "topic": "Seo, Wada and Yamazaki's spectral geometric Ando–Hiai implication",
+  "title": "Two exponents in Seo, Wada and Yamazaki's spectral Ando–Hiai problem: an extension of Kang's counterexamples",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Using the slope at weight zero, we extend Kang’s negative answer (28 October 2026, Theorem 3.6, doi:10.5281/zenodo.23722531) from Seo, Wada and Yamazaki’s Problem 3.11 (arXiv:2512.22807v1, p. 10) to the independent powers of Problem 4.4 (p. 13). For every pair of powers in (0,1]² except (1,1), the implication fails on real positive definite 2×2 matrices throughout an interval near one endpoint. One matrix pair and one interval suffice on compact sets of ordered powers.",
+  "summary": "For 0<s≤r≤1 except r=s=1, a fixed first matrix and a suitable second matrix give strict counterexamples near weight zero, uniformly on compact sets. Swapping gives the other ordering near one. The pinned Lean result proves the finite-dimensional diagonal refutation, and counterexample proves the pointwise weak-order family near zero. The independent powers, strict order, uniformity and corollaries have written proofs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/ccb8753117b2deca0b642a7d4b3a5cdfd3f50e09/D5/S3/Quantum/Matrix/SeoWadaYamazakiAndoHiaiRefutation.lean"
+}

@@ -1,0 +1,174 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Two exponents in Seo, Wada and Yamazaki's spectral Ando--Hiai problem: an extension of Kang's counterexamples},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Spectral geometric means; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Two exponents in Seo, Wada and Yamazaki's spectral Ando--Hiai problem: an extension of Kang's counterexamples}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Using the slope at weight zero, we extend Kang's negative answer (28 October 2026, \cite[Theorem~3.6]{k1}) from Seo, Wada and Yamazaki's Problem~3.11 (arXiv:2512.22807v1, p.~10) to the independent powers of Problem~4.4 (p.~13). For every pair of powers in $(0,1]^2$ except $(1,1)$, the implication fails on real positive definite $2\times2$ matrices throughout an interval near one endpoint. One matrix pair and one interval suffice on compact sets of ordered powers.
+\end{abstract}
+
+\section{Which powers work at every weight?}
+For strictly positive operators $A,B$ let $P$ be the unique strictly positive solution of $PAP=B$. Indeed,
+\[
+ P=A^{-1/2}(A^{1/2}BA^{1/2})^{1/2}A^{-1/2}
+\]
+by uniqueness of the positive square root. Write $F_t(A,B)=P^tAP^t$ for the weighted spectral geometric mean $A\natural_t B$. All powers are spectral and order is L\"owner order. For $0<t<1$, $t\ne1/2$, Seo, Wada and Yamazaki \cite[pp.~10--13]{swy} pose the following two questions. Does
+\begin{equation}\label{question}
+ F_t(A,B)\le I\quad\Longrightarrow\quad F_{\theta}(A^r,B^s)\le I,
+ \qquad \theta=\theta_{r,s}(t)=\frac{rt}{s(1-t)+rt},
+\end{equation}
+hold for all $r=s=q\in(0,1]$ (Problem~3.11), or even for all $r,s\in(0,1]$ (Problem~4.4, equation (4.1))? Both answers are negative. In fact the identity pair of powers is the only one that works at every such weight, even in dimension two.
+
+Seo, Wada and Yamazaki \cite[Theorem~3.9 and Remark~3.10]{swy} proved the diagonal case for $q\le\min\{t/(1-t),(1-t)/t\}$. Kang \cite[Theorems~3.6 and 4.4]{k1} proved this range together with $q=1$ is exact in dimensions at least three, and exhibited a two-dimensional violation of the norm comparison for $q=9/10$ and $0<t\le1/100$. His later hyperbolic argument \cite[Remark~4.6]{k4} treats every $0<q<1$ near zero. We keep $A$ fixed and vary the spectral gap of $B$. The limiting slope then separates the roles of $r$ and $s$.
+
+\begin{theorem}\label{main}
+Fix $a>0$ and let $K$ be a nonempty compact subset of
+$\{(r,s):0<s\le r\le1\}\setminus\{(1,1)\}$. For $A=\operatorname{diag}(1,e^{-a})$ there are a real symmetric positive definite $B$ and $0<\delta<1/2$ such that
+\[
+ F_t(A,B)<I,\qquad F_{\theta_{r,s}(t)}(A^r,B^s)\nleq I
+ \qquad ((r,s)\in K,\ 0<t<\delta).
+\]
+Here $X<I$ means $I-X$ is positive definite. Interchanging $A,B$ and $r,s$ gives the corresponding failures for $1-\delta<t<1$.
+\end{theorem}
+
+\section{Proof by separation of slopes}
+Put $v=(\sqrt3/2,1/2)^{\mathsf T}$, $Q=vv^{\mathsf T}$ and
+\[
+ B=e^b(e^u Q+e^{-u}(I-Q)),\qquad u>0,\quad b\in\mathbb R.
+\]
+The complementary projections give $B^s$ by replacing $(b,u)$ with $(sb,su)$. Let $P_{r,s}$ be the transport from $A^r$ to $B^s$. Differentiating $P_{r,s}^z$ at zero gives $\log P_{r,s}$. As $A^r$ fixes the first coordinate vector,
+\[
+ L_{r,s}:=\left.\frac{d}{dz}F_z(A^r,B^s)_{11}\right|_{z=0}
+ =2(\log P_{r,s})_{11}.
+\]
+We claim, uniformly on $K\cup\{(1,1)\}$ as $u\to\infty$, that
+\begin{equation}\label{slope}
+ L_{r,s}=s(b+u/2)+g(r)+o(1),\qquad
+ g(r)=\frac{ar}{4}-\frac12\log m_r,\qquad m_r=v^{\mathsf T}A^rv=\frac{3+e^{-ar}}4 .
+\end{equation}
+
+\paragraph{The two eigenvalues.}
+For a positive definite $2\times2$ matrix $M$,
+\[M^{1/2}=(M+\sqrt{\det M}\,I)/\sqrt{\operatorname{tr}M+2\sqrt{\det M}},\]
+as one sees on each eigenvalue. Apply this to $A^{r/2}B^sA^{r/2}$, of determinant $e^{2sb-ar}$. With $x=e^{-ar/2}$ and $y=e^{-su}$ we obtain
+\begin{equation}\label{transport}
+ e^{-s(b+u)/2}P_{r,s}=
+ \frac{Q+y^2(I-Q)+y\operatorname{diag}(x,1/x)}
+ {\sqrt{m_r+y^2(1+x^2-m_r)+2xy}}
+ =m_r^{-1/2}Q+O(y).
+\end{equation}
+The error is uniform since $x\ge e^{-a/2}$ and $m_r\ge3/4$. The two eigenvalues of the scaled matrix are $m_r^{-1/2}+O(y)$ and $O(y)$ by the variational principle. Its top projection is $Q+O(y)$ by subtracting the smaller eigenvalue times $I$ and dividing by the gap. Thus the eigenvalues $\lambda_+>\lambda_-$ of $P_{r,s}$ satisfy
+\[
+ \log\lambda_+=s(b+u)/2-\tfrac12\log m_r+O(y),
+ \qquad \log\lambda_++\log\lambda_-=sb+ar/2,
+\]
+the latter by determinants. The top projection has first diagonal entry $3/4+O(y)$. Hence
+$L_{r,s}=\tfrac32\log\lambda_++\tfrac12\log\lambda_-+O(y(1+u))$,
+since the log gap is $O(1+u)$ independently of $b$. This proves \eqref{slope} even for varying $b$, as $\min_K s>0$.
+
+\paragraph{One scale for all powers.}
+We have $g(0)=0$, $g'(r)=a/4+a/(2(3e^{ar}+1))>0$ and $g'$ strictly decreasing. Hence $g(r)>rg(1)$ for $0<r<1$, and $g(1)>0$. On $K$ this gives $g(r)>s g(1)$, including $r=1$ since then $s<1$. Set
+\[
+ \eta=\tfrac12\min_K(g(r)-s g(1))>0,\qquad
+ b=-u/2-g(1)-\eta .
+\]
+Then $L_{1,1}\to-\eta$ and $L_{r,s}\ge\eta+o(1)$ uniformly. Fix a finite $u$ so that $L_{1,1}<0$ and all $L_{r,s}>\eta/2$ on $K$.
+
+\paragraph{Matrix order.}
+At $t=0$ the first leading minor and determinant of $I-F_t(A,B)$ vanish. Their derivatives are $-L_{1,1}$ and $-(1-e^{-a})L_{1,1}$, since the off-diagonal starts at zero. Both are positive, giving strict order for small positive $t$. The powered first entry starts at one with derivative $(r/s)L_{r,s}$ because $\theta'_{r,s}(0)=r/s$. This derivative exceeds $\eta/2$ at zero. Its continuity in $(t,r,s)$, from the positive matrix logarithm and exponential, gives a common positive interval by compactness. The entry therefore exceeds one throughout that interval. Finally $P^{-1}$ transports $B$ to $A$, so $F_{1-t}(B,A)=P^{t-1}BP^{t-1}=F_t(A,B)$. Since $\theta_{s,r}(1-t)=1-\theta_{r,s}(t)$, the last assertion follows. \hfill$\square$
+
+\section{Consequences and scope}
+\begin{corollary}
+For $0<r,s\le1$, \eqref{question} holds for all strictly positive matrix pairs of size two and all $0<t<1$, $t\ne1/2$, if and only if $r=s=1$.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{main} to a singleton, swapping the powers when $r<s$. For $r=s=1$ the conclusion repeats the hypothesis.
+\end{proof}
+This leaves the classification at a prescribed weight in dimension two separate, even along the diagonal \cite[Problem~5.1]{k6}.
+
+Write $S_{t,p}=F_t(A^p,B^p)^{1/p}$ for $p>0$. Log-majorization $X\prec_{\log}Y$ requires the product of the $j$ largest eigenvalues of $X$ to be at most the corresponding product for $Y$ at every $j$, with equality at full size.
+
+\begin{corollary}
+For every nonempty compact interval $J\subset(0,1)$ a single pair as in Theorem~\ref{main} gives, for all $q\in J$ and all sufficiently small positive $t$,
+\[
+ S_{t,q}\not\prec_{\log} S_{t,1},\qquad
+ \|S_{t,q}\|>\|S_{t,1}\|
+\]
+for every unitarily invariant norm.
+\end{corollary}
+\begin{proof}
+Use $K=\{(q,q):q\in J\}$. The largest eigenvalues $x$ of $S_{t,q}$ and $y$ of $S_{t,1}$ satisfy $x>1>y$. Both determinants equal $d=(\det A)^{1-t}(\det B)^t$ by the transport equation. Since $x>y\ge\sqrt d$, we have $x+d/x>y+d/y$. Thus $(y,d/y)$ is weakly majorized by $c(x,d/x)$ for some $c<1$ close to one. For completeness, the norm on nonnegative diagonal entries is the supremum of dot products against nonnegative decreasing dual unit vectors on sorted inputs, by sign and permutation invariance. Those dot products are nonnegative combinations of the two partial sums. This proves the strict norm inequality by diagonalization.
+\end{proof}
+
+In particular the exponent ordering in Hiai \cite[Problem~3.12, p.~18]{hiai} is insufficient for standard $\mathrm{SG}$ across weights. The counterexamples violate Gan and Tam \cite[Theorem~3.3, (3.5)--(3.6)]{gt}. Taking inputs $A^q,B^q$ and exponent $1/q$ violates (3.4) as well. Kang \cite[Corollaries~3.7 and 4.5]{k1} already obtains such failures. The strict norm conclusion rules out the monotone decrease as $p\downarrow0$ discussed in \cite[(6.3), p.~20]{swy} and asserted in \cite[Theorem~4.1, (4.4), and Corollary~4.2]{gt}. This concerns monotonicity, leaving convergence intact. The trace case applies to the two-input reading of \cite[Corollary~3.10]{gt}, whose final line prints the same input twice. Literally, taking the two Hermitian generators $0,I$ there gives constant trace $2$ instead of limit $2e^t$.
+
+Dividing $A,B$ separately by the square roots of their determinants multiplies all $S_{t,p}$ by the same factor, since $F_t(cA,dB)=c^{1-t}d^t F_t(A,B)$ by uniqueness of transport. Thus the log-majorization failures persist for determinant-one matrices. By \cite[Example~5.1]{gt}, Kostant's order there for $\mathrm{SL}_2(\mathbb C)$ is log-majorization. This also gives counterexamples to \cite[Theorem~5.7 and the monotonicity in Theorem~5.10]{gt}, taking traceless logarithms for the latter.
+
+\begin{corollary}
+In the L\"owner order interpretation of \cite[Problem~6.7, p.~21]{swy}, neither universal direction holds between $F_t$ and the second mean
+\[G_k=C_k^{1/2}A^{2(1-k)}C_k^{1/2},\qquad C_k=A^{-1/2}(A^{1/2}BA^{1/2})^kA^{-1/2},\]
+for interior weights except $t=k=1/2$, where the means coincide.
+\end{corollary}
+\begin{proof}
+For $t\ne k$ take $A=I$ and $B=cI$ on either side of $c=1$. At the common midpoint both expressions equal $P^{1/2}AP^{1/2}$ since $C_{1/2}=P$. For $k=t$, both determinants are $(\det A)^{1-t}(\det B)^t$, so order would force equality by conjugating the larger matrix by the inverse square root of the smaller one. Its resulting eigenvalues would all be at least one with product one.
+
+Take $A$ as in Theorem~\ref{main} and let $B$ tend to $Q$ through $Q+\epsilon(I-Q)$, $\epsilon\downarrow0$. Positive powers are continuous here. Since $A^{1/2}QA^{1/2}$ has sole nonzero eigenvalue $m_1$, $C_t$ tends to $m_1^{t-1}Q$ and $P$ to $m_1^{-1/2}Q$. Consequently
+\[
+ F_t\longrightarrow m_1^{1-t}Q,\qquad
+ G_t\longrightarrow m_1^{t-1}m_{2(1-t)}Q .
+\]
+These differ by strict Jensen inequality for $z^{2(1-t)}$ on $1,e^{-a}$ with weights $3/4,1/4$ when $t\ne1/2$. Thus equality fails already for small positive $\epsilon$.
+\end{proof}
+This comparison concerns matrix order. It does not classify log-majorization between the two means.
+
+\paragraph{Mathematical verification.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/ccb8753117b2deca0b642a7d4b3a5cdfd3f50e09/D5/S3/Quantum/Matrix/SeoWadaYamazakiAndoHiaiRefutation.lean}{Lean source}, the declaration \texttt{result} proves the negation of the universal finite-dimensional diagonal implication, using dimension two and $q=1/2$. Its auxiliary theorem \texttt{counterexample} gives, for each $0<q<1$, a complex positive definite pair of size two with $F_t\le I$ and powered failure near zero. The fixed $A$, strict order, uniformity, independent powers, endpoint transfer and corollaries have written proofs here. The accompanying integer calculation checks the algebra of \eqref{transport}.
+
+\begin{thebibliography}{9}
+\bibitem{swy}
+Y. Seo, S. Wada, and T. Yamazaki,
+\emph{On the Ando--Hiai property for spectral geometric means},
+Linear Algebra Appl. \textbf{746} (2026), 18--47.
+\href{https://doi.org/10.1016/j.laa.2026.05.013}{doi:10.1016/j.laa.2026.05.013};
+\href{https://arxiv.org/abs/2512.22807v1}{arXiv:2512.22807v1}.
+\bibitem{k1} S. Kang, \emph{The Ando--Hiai property of the weighted spectral geometric mean}, Zenodo, 28 October 2026, \href{https://doi.org/10.5281/zenodo.23722531}{doi:10.5281/zenodo.23722531}.
+\bibitem{k4} S. Kang, same title, 13 December 2026, \href{https://doi.org/10.5281/zenodo.25145679}{doi:10.5281/zenodo.25145679}.
+\bibitem{k6} S. Kang, same title, 17 December 2026, \href{https://doi.org/10.5281/zenodo.25318609}{doi:10.5281/zenodo.25318609}.
+\bibitem{gt}
+L. Gan and T.-Y. Tam,
+\emph{Inequalities and limits of weighted spectral geometric mean},
+Linear Multilinear Algebra \textbf{72} (2024), 261--282.
+\href{https://doi.org/10.1080/03081087.2022.2158294}{doi:10.1080/03081087.2022.2158294};
+\href{https://arxiv.org/abs/2109.00351v2}{arXiv:2109.00351v2}.
+\bibitem{hiai}
+F. Hiai,
+\emph{Log-majorizations between quasi-geometric type means for matrices},
+Linear Algebra Appl. \textbf{735} (2026), 123--174.
+\href{https://doi.org/10.1016/j.laa.2026.01.003}{doi:10.1016/j.laa.2026.01.003};
+\href{https://arxiv.org/abs/2510.04691v3}{arXiv:2510.04691v3}.
+\end{thebibliography}
+
+\noindent License: \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}
