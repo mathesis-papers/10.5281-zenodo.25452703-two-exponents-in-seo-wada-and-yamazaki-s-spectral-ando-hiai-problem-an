@@ -5,13 +5,15 @@
 Using the slope at weight zero, we extend Kang’s negative answer (28 October 2026, Theorem 3.6, doi:10.5281/zenodo.23722531) from Seo, Wada and Yamazaki’s Problem 3.11 (arXiv:2512.22807v1, p. 10) to the independent powers of Problem 4.4 (p. 13). For every pair of powers in (0,1]² except (1,1), the implication fails on real positive definite 2×2 matrices throughout an interval near one endpoint. One matrix pair and one interval suffice on compact sets of ordered powers.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25452704](https://doi.org/10.5281/zenodo.25452704)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25452703](https://doi.org/10.5281/zenodo.25452703)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai](https://mathesis-omega-research.apps.chrono-ai.fun/papers/seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Two exponents in Seo, Wada and Yamazaki's spectral Ando–Hiai problem: an extension of Kang's counterexamples. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai?version=2
+Haobo Ma, Wenlin Zhang (2026). Two exponents in Seo, Wada and Yamazaki's spectral Ando–Hiai problem: an extension of Kang's counterexamples. Mathesis, version 2. https://doi.org/10.5281/zenodo.25452704
 
 ## Statement progress
 
